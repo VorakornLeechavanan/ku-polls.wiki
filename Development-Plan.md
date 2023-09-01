@@ -45,11 +45,11 @@ Iteration | Milestone
 
 # Technology and Tools
 
-Python programming language to implement the application.
-Django web framework.
-Github for source code repository, issue tracking, and automatic testing.
-Github Wiki for project documents.
-Github Project for backlog, task planning, and task boards iteration work management.
+- Python programming language to implement the application.
+- Django web framework.
+- Github for source code repository, issue tracking, and automatic testing.
+- Github Wiki for project documents.
+- Github Project for backlog, task planning, and task boards iteration work management.
 
 
 
