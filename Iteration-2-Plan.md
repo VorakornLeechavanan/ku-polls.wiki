@@ -13,5 +13,5 @@ Create and activate an end date of a question to fix a duration of the question,
 # Milestone
 
 1. The application has functional properties that an admin can define start date and end date of the question. 
-
+2. Users can view the voting results whether they submitted the choice or not.
 
