@@ -43,7 +43,7 @@ Iteration | Milestone
 1 | Application displays a list of active polls and allows voting on each poll.
   | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.
 2 | The application has functional properties that an admin can define start date and end date of the question.
- | Users can view the voting results whether they submitted for a choice or not.
+  | Users can view the voting results whether they submitted for a choice or not.
 
 # Technology and Tools
 
