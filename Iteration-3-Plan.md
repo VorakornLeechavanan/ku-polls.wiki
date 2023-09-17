@@ -11,4 +11,4 @@ Add the user authentication into the application so the new requirement for the 
 
 
 # Milestone
-Voting results are more reliable because each question is allowed only one vote point for each user
+Voting results are more reliable because each question is allowed only one vote point for each user.
