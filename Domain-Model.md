@@ -1,1 +1,1 @@
-![Domain Model](https://drive.google.com/file/d/1ybs4krFdI01p1XRtKYcYnvotMhtBemvQ/view?usp=sharing)
+![Image 17-9-2566 BE at 12 09](https://github.com/VorakornLeechavanan/ku-polls/assets/92812914/fa41f1ac-4f18-4a05-b8b7-53920dd1b6da)
