@@ -1,6 +1,6 @@
 # Goal
 
-Add the user authentication into the application so the new requirement for the application is the user must log in before submitting the vote session. 
+Add the user authentication into the application so the new requirement for the application is the user must log in before submitting in the vote session. 
 
 # Features
 1. The authentication system is included for the user to log in before submitting the voting session.
