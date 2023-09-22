@@ -1,6 +1,6 @@
 # Goal
 
-Develop the overall view of the application and create an "Installation.md" document to clarify an installation progress step by step.
+Develop the overall view of the application and create a document to clarify an installation progress step by step.
 
 # Features
 1. Application contains the completed README.md and Installation.md file which these files are provided for a better understanding about the application.
