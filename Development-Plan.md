@@ -44,6 +44,7 @@ Iteration | Milestone
 2 | The application has functional properties that an admin can define start date and end date of the question.
   | Users can view the voting results whether they submitted for a choice or not.
 3 | Voting results are more reliable because each question is allowed only one vote point for each user.
+4 | User can follow the installation progress of the application appropriately.
 
 # Technology and Tools
 
